@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+LLM+agents+%26+RAG+systems;Low-latency+AI+with+FastAPI+%2B+streaming;Computer+Vision+%26+Machine+Learning;M.Sc.+Mathematics+%E2%86%92+AI+Engineering" alt="Typing SVG" /></a>
 
 <p>
-  <a href="https://ashishlahire.lovable.app"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://ashishlahire.github.io"><img src="https://img.shields.io/badge/Portfolio-8B1E2D?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/ashish-lahire-186111256"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:ashishlahire12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=AshishLahire&style=for-the-badge&color=2c5364&label=Profile+Views" />
@@ -110,7 +110,7 @@ timeline
 |---|---|---|
 | 🛃 **TradeVerify AI** · *FedEx* · 👑 **Team Lead** | Verifies trade documents (invoice, packing list, B/L, LC) with OCR, forensics, sanctions screening and a customs review workflow | `Python` `OCR` `OpenCV` `Security` |
 | 🚚 **LastMile AI** · *Govt. of Andhra Pradesh* · 👑 **Team Lead** | Predicts delivery delays, forecasts demand and optimises routes for supplies to Anganwadi centres across 15 districts | `FastAPI` `XGBoost` `React` `Leaflet` |
-| 🔎 **Pramaan** · *Nasscom × Fujitsu* | Detects fake government notices in 23 Indian languages using OCR, speech-to-text, forensic rules and hybrid retrieval | `PaddleOCR` `Whisper` `RAG` `HDBSCAN` |
+| 🔎 **Pramaan** · *Nasscom × Fujitsu* | Detects fake government notices in 12 Indian languages using OCR, speech-to-text, forensic rules and hybrid retrieval | `PaddleOCR` `Whisper` `RAG` `HDBSCAN` |
 | 🖐️ **[Fingerprint Liveness](https://github.com/AshishLahire/contactless-fingerprint-liveness)** | Tells live fingers from spoofs in contactless fingerprint images | `PyTorch` `EfficientNet` `OpenCV` |
 | 📈 **Trading Dashboard** | Broker-integrated trading terminal with live market data, paper trading and AI-assisted insights | `FastAPI` `React` `WebSockets` |
 | 🎯 **[Object Tracking](https://github.com/AshishLahire/tracking_an_object_in_self_recorded_videos)** · *IIT Mandi* | Tracks any user-selected object through real-world videos, robust to motion and occlusion | `PyTorch` `CoTracker-v3` `OpenCV` |
