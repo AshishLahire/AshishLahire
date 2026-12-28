@@ -19,6 +19,7 @@
 
 I'm an **AI/ML Engineer from Pune** (since May 2026) with a postgraduate background in **Mathematics** and a minor in **Data Science & ML from IIT Mandi**. I build practical AI systems — from **RAG-powered agents** and **LLM document pipelines** to **computer vision** and classic **ML pipelines** — and ship them as working, deployed apps.
 
+- 🌐 Portfolio: [ashishlahire.github.io](https://ashishlahire.github.io)
 - 💼 Working as an **AI/ML Engineer** since **May 2026**
 - 🔭 Currently building a **broker-integrated trading platform** (FastAPI + React) with paper trading, live market data and AI-assisted insights
 - 🧠 Interested in agentic workflows, retrieval, low-latency inference and applied CV
